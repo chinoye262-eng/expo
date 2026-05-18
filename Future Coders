@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Future Coders",
+    "slug": "future-coders",
+
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#050816"
+    },
+
+    "android": {
+      "package": "com.futurecoders.app"
+    }
+  }
